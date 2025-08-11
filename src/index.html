@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AWS CI/CD Lab - Success!</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #FF9500 0%, #FF6B35 100%);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: white;
+        }
+        .container {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 2rem;
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+        }
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        .info {
+            font-size: 1.2rem;
+            margin: 1rem 0;
+        }
+        .aws-services {
+            display: flex;
+            justify-content: space-around;
+            margin: 2rem 0;
+            flex-wrap: wrap;
+        }
+        .service {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 1rem;
+            border-radius: 8px;
+            margin: 0.5rem;
+            min-width: 150px;
+        }
+        .timestamp {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            margin-top: 2rem;
+        }
+        .success-icon {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="success-icon">🚀</div>
+        <h1>AWS CI/CD Lab Success!</h1>
+
+        <div class="aws-services">
+            <div class="service">
+                <h3>📦 CodeBuild</h3>
+                <p>✅ Build Complete</p>
+            </div>
+            <div class="service">
+                <h3>🔄 CodePipeline</h3>
+                <p>✅ Pipeline Executed</p>
+            </div>
+            <div class="service">
+                <h3>🚀 CodeDeploy</h3>
+                <p>✅ Deployed to EC2</p>
+            </div>
+        </div>
+
+        <div class="info">
+            <p>🌐 Nginx Server Running on EC2</p>
+            <p>☁️ Fully AWS-Native CI/CD Pipeline</p>
+        </div>
+
+        <div class="timestamp">
+            <p>Deployed: <span id="timestamp"></span></p>
+            <p>Environment: AWS Production</p>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('timestamp').textContent = new Date().toLocaleString();
+    </script>
+</body>
+</html>
